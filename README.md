@@ -3,9 +3,10 @@
 I started with C in 2005 and haven't stopped since.
 
 Right now I'm building:
+- **[anchor](https://github.com/fuseraft/anchor)** — a small, safe-by-default coding agent for the terminal ([docs](https://fuseraft.ai/anchor/))
 - **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a multi-agent orchestration framework
 - **[kiwi](https://github.com/fuseraft/kiwi)** — a scripting language
-- **[zest](https://github.com/fuseraft/zest)** — a package manager for Kiwi
+- **[compendium](https://github.com/fuseraft/compendium)** — connects AI agents to the documents a business already has
 
 Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/scottcstauffer) or [X](https://x.com/scottyislegit).
 
