@@ -4,7 +4,7 @@ I started with C in 2005 and haven't stopped since.
 
 Right now I'm building:
 - **[anchor](https://github.com/fuseraft/anchor)** — a small, safe-by-default coding agent for the terminal ([docs](https://fuseraft.ai/anchor/))
-- **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a multi-agent orchestration framework
+- **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a model-agnostic coding agent for the terminal that scales into verified multi-agent pipelines
 - **[kiwi](https://github.com/fuseraft/kiwi)** — a scripting language
 - **[compendium](https://github.com/fuseraft/compendium)** — connects AI agents to the documents a business already has
 
