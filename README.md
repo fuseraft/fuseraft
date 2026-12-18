@@ -1,13 +1,27 @@
 ### Hi, I'm Scotty.
 
-I started with C in 2005 and haven't stopped since.
+I build AI agents that do real work and can show their receipts. I started with C in 2005 and haven't stopped since; these days most of that code is about getting language models to change software safely.
 
-Right now I'm building:
+What I care about:
+- **Any model.** Claude, GPT, Grok, Gemini, a local Ollama model: the agent shouldn't care which one you use.
+- **Ask first.** An agent that edits files or runs commands should ask before it does, unless you've told it not to.
+- **Check the evidence.** In a multi-agent pipeline, a handoff only goes through when the files, test runs and reviews it depends on are actually there.
+
+#### Coding agents
+- **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a model-agnostic coding agent for the terminal that scales into verified multi-agent teams
 - **[anchor](https://github.com/fuseraft/anchor)** — a small, safe-by-default coding agent for the terminal ([docs](https://fuseraft.ai/anchor/))
-- **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a model-agnostic coding agent for the terminal that scales into verified multi-agent pipelines
+- **[fuseraft-vscode](https://github.com/fuseraft/fuseraft-vscode)** — fuseraft in a VS Code chat panel
 - **[fuseraft-web](https://github.com/fuseraft/fuseraft-web)** — fuseraft in the browser, shared by a team, driving fuseraft daemons on other machines
-- **[kiwi](https://github.com/fuseraft/kiwi)** — a scripting language
+
+#### Giving agents context
 - **[compendium](https://github.com/fuseraft/compendium)** — connects AI agents to the documents a business already has
+- **[sql-mcp](https://github.com/fuseraft/sql-mcp)** — a lightweight MCP server for SQL Server, Oracle, Postgres and MySQL
+- **[skills](https://github.com/fuseraft/skills)** — agent skills for day-to-day work in a .NET shop
+
+#### Keeping them honest
+- **[fuseraft-evals](https://github.com/fuseraft/fuseraft-evals)** — end-to-end evals for fuseraft's multi-agent teams
+
+Outside AI, I also wrote **[kiwi](https://github.com/fuseraft/kiwi)**, a scripting language.
 
 Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/scottcstauffer) or [X](https://x.com/scottyislegit).
 
