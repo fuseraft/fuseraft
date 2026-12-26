@@ -11,7 +11,7 @@ What I care about:
 - **[fuseraft-cli](https://github.com/fuseraft/fuseraft-cli)** — a model-agnostic coding agent for the terminal that scales into verified multi-agent teams
 - **[anchor](https://github.com/fuseraft/anchor)** — a small, safe-by-default coding agent for the terminal ([docs](https://fuseraft.ai/anchor/))
 - **[fuseraft-vscode](https://github.com/fuseraft/fuseraft-vscode)** — fuseraft in a VS Code chat panel
-- **[fuseraft-web](https://github.com/fuseraft/fuseraft-web)** — fuseraft in the browser, shared by a team, driving fuseraft daemons on other machines
+- **[fuseraft Command](https://github.com/fuseraft/fuseraft-web)** — command your AI workforce from the browser: a self-hosted app where a team runs fuseraft chats, bots and crews, on this machine or others ([docs](https://fuseraft.ai/fuseraft-web/))
 
 #### Giving agents context
 - **[compendium](https://github.com/fuseraft/compendium)** — connects AI agents to the documents a business already has
