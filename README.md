@@ -10,8 +10,8 @@ What I care about:
 #### Coding agents
 - **[fuseraft](https://github.com/fuseraft/fuseraft-cli)** — a model-agnostic coding agent for the terminal that scales into verified multi-agent teams ([docs](https://fuseraft.ai/fuseraft-cli/))
 - **[anchor](https://github.com/fuseraft/anchor)** — a small, safe-by-default coding agent for the terminal ([docs](https://fuseraft.ai/anchor/))
-- **[fuseraft for VS Code](https://github.com/fuseraft/fuseraft-vscode)** — the fuseraft agent in a VS Code chat panel
-- **[fuseraft Command](https://github.com/fuseraft/fuseraft-web)** — command your AI workforce from the browser: a self-hosted app where a team runs fuseraft chats, bots and crews, on this machine or others ([docs](https://fuseraft.ai/fuseraft-web/))
+- **[fuseraft for VS Code](https://github.com/fuseraft/fuseraft-vscode)** — the same agent in a VS Code chat panel, with each edit shown as a diff to approve
+- **[fuseraft Command](https://github.com/fuseraft/fuseraft-web)** — assign the work, approve what matters: a self-hosted app where a team runs fuseraft chats, bots and crews from the browser, on this machine or others ([docs](https://fuseraft.ai/fuseraft-web/))
 
 #### Giving agents context
 - **[compendium](https://github.com/fuseraft/compendium)** — connects AI agents to the documents a business already has
